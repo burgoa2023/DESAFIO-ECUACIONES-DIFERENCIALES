@@ -1,11 +1,9 @@
-# 🐾 PATITAS CON HOGAR
+# PATITAS CON HOGAR
 ### Simulador educativo de ecuaciones diferenciales ordinarias
 
 **Materia:** COM 254 – Métodos Numéricos  
 **Desafío:** Ecuaciones Diferenciales  
 **Autor:** Carlos Illed Burgoa Orellana
-
----
 
 ## 1. Descripción del proyecto
 
